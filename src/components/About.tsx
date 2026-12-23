@@ -12,10 +12,10 @@ interface StatItem {
 }
 
 const STATS: StatItem[] = [
-  { label: "MERN Stack", percent: "70%" },
-  { label: "React/Next", percent: "80%" },
-  { label: "Backend", percent: "75%" },
-  { label: "Architecture", percent: "95%" },
+  { label: "MERN Stack", percent: "100%" },
+  { label: "React/Next", percent: "100%" },
+  { label: "Backend", percent: "100%" },
+  { label: "Architecture", percent: "100%" },
 ];
 
 function AboutComponent() {
