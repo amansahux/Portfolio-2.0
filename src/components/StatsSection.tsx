@@ -8,7 +8,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const STATS = [
   { value: "10+", label: "Personal Projects" },
-  { value: "1+", label: "Years of Learning" },
+  { value: "1.5+", label: "Years of Learning" },
   { value: "20+", label: "Technologies Learned" },
   { value: "1000+", label: "Hours Coding" },
 ];
