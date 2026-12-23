@@ -82,9 +82,9 @@ function AboutComponent() {
           <div ref={statsRef} className="grid grid-cols-2 gap-6">
             {STATS.map((stat) => (
               <div key={stat.label} className="stat-card glass-card p-6 rounded-lg text-center hover:scale-105 transition-transform silver-glow">
-                <h3 className="font-label-caps text-label-caps text-on-surface-variant uppercase mb-4">
+                {/* <h3 className="font-label-caps text-label-caps text-on-surface-variant uppercase mb-4">
                   {stat.label}
-                </h3>
+                </h3> */}
                 <p className="text-headline-md font-bold text-on-surface">{stat.percent}</p>
                 <div className="bg-surface-container-highest h-1.5 mt-4 rounded-full overflow-hidden" style={{ width: stat.percent }} >
                   <div 
