@@ -27,7 +27,7 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
-const SITE_URL = "https://portfolio-amansahu.vercel.app";
+const SITE_URL = "https://amansahu.me";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

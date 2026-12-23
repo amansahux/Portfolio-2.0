@@ -218,7 +218,7 @@ export const projectsData: ProjectItem[] = [
       "Strengthened full-stack product engineering skills across authentication, REST API architecture, dynamic survey systems, MongoDB data modeling, customer feedback analytics, responsive UX, and organization-scoped application design.",
 
     // LINKS
-    demoUrl: "https://ricoz-feedback.onrender.com/",
+    demoUrl: "https://recoz-feedback-1b3a9.containers.snapdeploy.app",
     codeUrl: "https://github.com/amansahux/Ricoz-Feedback",
     versionLabel: "VERSION 1.0.0-MVP",
 
@@ -534,7 +534,7 @@ export const projectsData: ProjectItem[] = [
       "Strengthened end-to-end full-stack engineering proficiency across authentication, state management, database modeling, payment gateway integrations, and high-concurrency order workflows.",
 
     // LINKS
-    demoUrl: "https://snitch-kd3p.onrender.com",
+    demoUrl: "https://snitch-04dc6.containers.snapdeploy.app",
     codeUrl: "https://github.com/amansahux/Snitch",
     versionLabel: "VERSION 1.4.0-PROD",
 
@@ -689,7 +689,7 @@ export const projectsData: ProjectItem[] = [
       "Deepened practical experience in full-stack architecture, role-based authorization, real-time systems, task workflows, server-state management, and building feature-based React applications.",
 
     // LINKS
-    demoUrl: "https://team-sync-x77s.onrender.com",
+    demoUrl: "https://team-sync-04dc6.containers.snapdeploy.app",
     codeUrl: "https://github.com/amansahux/TEAM-SYNC",
     versionLabel: "VERSION 1.0.0-PROD",
 
